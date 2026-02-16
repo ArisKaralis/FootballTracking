@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment
+.conda/
+.env
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights
+*.pt
+
+# Videos
+input-videos/
+output_videos/
+
+# YOLO runs
+runs/
+
+# Stubs (cached pickle files)
+stubs/
+
+# Training data (large dataset)
+training/football-players-detection-1/
